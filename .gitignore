@@ -1,0 +1,115 @@
+﻿# Environment variables
+.env
+.env.*
+**/.env
+**/.env.*
+
+backend/.env
+backend/.env.example
+backend/.env.sepay.example
+backend/.env.template
+
+# Dependencies
+node_modules/
+backend/node_modules/
+
+# Build
+dist/
+build/
+.vite/
+
+# Test reports and coverage
+coverage/
+backend/coverage/
+testing/reports/
+tests/reports/
+
+# Python
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Local browser drivers
+.drivers/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Environment variables
+.env
+.env.*
+**/.env
+**/.env.*
+
+backend/.env
+backend/.env.*
+backend/.env.example
+backend/.env.sepay.example
+backend/.env.template
+
+# Dependencies
+node_modules/
+backend/node_modules/
+
+# Build and coverage
+dist/
+build/
+.vite/
+coverage/
+backend/coverage/
+
+# Python
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Local drivers and reports
+.drivers/
+testing/reports/
+tests/reports/
+testing-report.html
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*_temp.txt
+server-log.txt
+backend/server-log.txt
+backend/temp.txt
+eslint-full-report.txt
+
+# Backups
+backup_*/
+*_backup/
+*.backup
+
+# Generated uploads
+backend/uploads/**/*.pdf
+backend/uploads/**/*.avif
+backend/uploads/**/*.jpg
+backend/uploads/**/*.jpeg
+backend/uploads/**/*.png
+backend/uploads/**/*.webp
+
+# Debug and local test pages
+debug-*.html
+manual-*-test.html
+quick-*-test.html
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
